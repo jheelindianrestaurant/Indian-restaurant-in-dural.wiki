@@ -11,6 +11,7 @@ Cooking with clay pots has been a part of Indian culinary culture for generation
 
 **Dal Makhani** - Dal Makhani is a rich and creamy lentil dish that is a staple in Indian cuisine. To prepare Dal Makhani in a clay pot, soak the lentils overnight and cook them with tomatoes, onions, and a mixture of spices. Simmer the dal in the clay pot for an extended period, allowing the flavors to intensify. The slow cooking process in the clay pot enhances the creamy texture and depth of flavors in this comforting dish.
 
+
 The art of cooking with clay pots brings out the true essence of traditional Indian cuisine. The use of clay pots not only enhances the flavors and aromas of the dishes but also adds a unique earthy taste that cannot be replicated with modern cookware. Whether you're an Indian food enthusiast or a professional chef looking for authentic recipes, incorporating clay pot cooking techniques will elevate your culinary experience.
 
 If you're in search of an authentic [Indian restaurant in Dural](https://jheel.com.au/), look no further. These traditional clay pot recipes will not only transport you to the vibrant streets of India but also satisfy your cravings for authentic Indian flavors. So go ahead, embrace the age-old tradition of cooking with clay pots and indulge in the richness and diversity of Indian cuisine like never before.
